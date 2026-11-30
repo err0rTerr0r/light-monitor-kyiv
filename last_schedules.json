@@ -4,7 +4,7 @@
       "2026-12-01": {
         "status": "normal",
         "slots": [
-          true,
+          false,
           true,
           true,
           true,
@@ -61,7 +61,7 @@
       "2026-12-01": {
         "status": "normal",
         "slots": [
-          true,
+          false,
           true,
           true,
           true,
