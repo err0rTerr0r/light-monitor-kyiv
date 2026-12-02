@@ -1,59 +1,6 @@
 {
   "github": {
     "GPV5.1": {
-      "2026-12-02": {
-        "status": "normal",
-        "slots": [
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          false,
-          false,
-          false,
-          false
-        ]
-      },
       "2026-12-03": {
         "status": "normal",
         "slots": [
@@ -111,59 +58,6 @@
   },
   "yasno": {
     "GPV5.1": {
-      "2026-12-02": {
-        "status": "normal",
-        "slots": [
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          false,
-          false,
-          false,
-          false
-        ]
-      },
       "2026-12-03": {
         "status": "normal",
         "slots": [
@@ -216,6 +110,10 @@
           false,
           false
         ]
+      },
+      "2026-12-04": {
+        "status": "pending",
+        "slots": null
       }
     }
   }
