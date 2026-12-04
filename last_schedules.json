@@ -1,60 +1,6 @@
 {
   "github": {
-    "GPV5.1": {
-      "2026-11-30": {
-        "status": "normal",
-        "slots": [
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false
-        ]
-      }
-    }
+    "GPV5.1": {}
   },
   "yasno": {
     "GPV5.1": {
