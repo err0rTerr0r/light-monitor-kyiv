@@ -4,59 +4,6 @@
   },
   "yasno": {
     "GPV5.1": {
-      "2026-12-08": {
-        "status": "normal",
-        "slots": [
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true
-        ]
-      },
       "2026-12-09": {
         "status": "normal",
         "slots": [
@@ -109,6 +56,10 @@
           false,
           false
         ]
+      },
+      "2026-12-10": {
+        "status": "pending",
+        "slots": null
       }
     }
   }
